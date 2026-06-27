@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Attendance File
+attendance.csv
+
+# Dataset Images
+dataset/
+
+# Trained Model
+model/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db

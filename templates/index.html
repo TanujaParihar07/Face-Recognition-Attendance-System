@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Face Recognition Attendance System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>👤 Face Recognition Attendance System</h1>
+
+    <p class="subtitle">
+        Smart Attendance System using Face Recognition Technology
+    </p>
+
+    <p id="datetime"></p>
+
+    <!-- Dashboard Cards -->
+
+    <div class="stats">
+
+        <div class="card">
+
+            <h3>👥 Registered Faces</h3>
+
+            <h2>{{ registered_faces }}</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📝 Today's Attendance</h3>
+
+            <h2>{{ attendance_today }}</h2>
+
+        </div>
+
+        <div class="card">
+
+            <h3>📷 Camera Status</h3>
+
+            <h2 id="status">🔴 OFF</h2>
+
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+        <button onclick="startCamera()">
+
+            <i class="fa-solid fa-camera"></i>
+
+            Start Camera
+
+        </button>
+
+        <button class="red" onclick="stopCamera()">
+
+            <i class="fa-solid fa-stop"></i>
+
+            Stop Camera
+
+        </button>
+
+        <a href="/attendance">
+
+            <button class="green">
+
+                <i class="fa-solid fa-table"></i>
+
+                View Attendance
+
+            </button>
+
+        </a>
+
+        <a href="/download">
+
+            <button class="blue">
+
+                <i class="fa-solid fa-download"></i>
+
+                Download CSV
+
+            </button>
+
+        </a>
+
+    </div>
+
+    <!-- Camera -->
+
+    <div class="camera-box">
+
+        <img
+            id="camera"
+            src=""
+            alt="Live Camera Feed">
+
+    </div>
+
+</div>
+
+<footer>
+
+    <p>
+        Developed by <strong>Tanuja Parihar</strong>
+    </p>
+
+    <p>
+        Python • Flask • OpenCV • LBPH Face Recognition
+    </p>
+
+</footer>
+
+<script>
+
+function startCamera(){
+
+    document.getElementById("camera").src="/video";
+
+    document.getElementById("status").innerHTML="🟢 ON";
+
+}
+
+function stopCamera(){
+
+    document.getElementById("camera").src="";
+
+    document.getElementById("status").innerHTML="🔴 OFF";
+
+}
+
+function updateTime(){
+
+    const now = new Date();
+
+    document.getElementById("datetime").innerHTML =
+        now.toLocaleString();
+
+}
+
+setInterval(updateTime,1000);
+
+updateTime();
+
+</script>
+
+</body>
+
+</html>

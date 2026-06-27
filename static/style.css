@@ -1,0 +1,285 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+
+    background:linear-gradient(135deg,#667eea,#764ba2);
+
+    min-height:100vh;
+
+    text-align:center;
+
+    padding:40px;
+
+}
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+}
+
+h1{
+
+    color:white;
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle{
+
+    color:#f1f1f1;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+
+}
+
+#datetime{
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:35px;
+
+}
+
+/* Dashboard Cards */
+
+.stats{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:35px;
+
+}
+
+.card{
+
+    width:250px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    color:#4338ca;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    color:#555;
+
+}
+
+/* Buttons */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+}
+
+button{
+
+    padding:15px 28px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    color:white;
+
+    background:#4338ca;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    background:#312e81;
+
+}
+
+.green{
+
+    background:#16a34a;
+
+}
+
+.green:hover{
+
+    background:#15803d;
+
+}
+
+.blue{
+
+    background:#0284c7;
+
+}
+
+.blue:hover{
+
+    background:#0369a1;
+
+}
+
+/* Camera */
+
+.camera-box{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.camera-box img{
+
+    width:800px;
+
+    max-width:100%;
+
+    border-radius:20px;
+
+    border:5px solid white;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.3);
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:40px;
+
+    color:white;
+
+    font-size:16px;
+
+    line-height:30px;
+
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+    h1{
+
+        font-size:30px;
+
+    }
+
+    .subtitle{
+
+        font-size:17px;
+
+    }
+
+    .card{
+
+        width:100%;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    button{
+
+        width:250px;
+
+    }
+
+}
+.red{
+
+    background:#dc2626;
+
+}
+
+.red:hover{
+
+    background:#b91c1c;
+
+}
+
+.camera-box img{
+
+    width:800px;
+
+    max-width:100%;
+
+    min-height:500px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    border:5px solid white;
+
+    background:white;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
